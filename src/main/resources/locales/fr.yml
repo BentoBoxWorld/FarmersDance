@@ -1,0 +1,11 @@
+protection:
+  flags:
+    FARMER_DANCE:
+      description: |-
+        &5 Active/désactive qui peut utiliser
+        &5 la danse sur l'île pour
+        &5 faire pousser les plantes plus vite.
+      name: "Protection Farmer Dance"
+      hint: |-
+        &c Tu n'as pas le rang pour danser ici.
+      icon: NETHERITE_HOE
