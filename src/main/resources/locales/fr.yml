@@ -1,0 +1,11 @@
+protection:
+  flags:
+    FARMER_DANCE:
+      description: |-
+        &5 Choisis qui peut danser
+        &5 sur l'île pour faire pousser
+        &5 les plantes plus vite.
+      name: "Danse du fermier"
+      hint: |-
+        &c Ton rang ne te permet pas de danser ici.
+      icon: NETHERITE_HOE
